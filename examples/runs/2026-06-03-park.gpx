@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-run-stats" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Park loop</name>
+    <desc>Synthetic running track for the folder-summary example. Not a recorded activity.</desc>
+  </metadata>
+  <trk>
+    <name>Park loop</name>
+    <trkseg>
+      <trkpt lat="45.0000000" lon="9.0000000">
+        <ele>100.00</ele>
+        <time>2026-06-03T07:30:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0008176" lon="9.0000000">
+        <ele>100.23</ele>
+        <time>2026-06-03T07:30:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0016351" lon="9.0000000">
+        <ele>100.45</ele>
+        <time>2026-06-03T07:31:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0024527" lon="9.0000000">
+        <ele>100.68</ele>
+        <time>2026-06-03T07:31:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0032703" lon="9.0000000">
+        <ele>100.91</ele>
+        <time>2026-06-03T07:32:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0040878" lon="9.0000000">
+        <ele>101.14</ele>
+        <time>2026-06-03T07:32:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0049054" lon="9.0000000">
+        <ele>101.36</ele>
+        <time>2026-06-03T07:33:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0057230" lon="9.0000000">
+        <ele>101.59</ele>
+        <time>2026-06-03T07:33:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0065405" lon="9.0000000">
+        <ele>101.82</ele>
+        <time>2026-06-03T07:34:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0073581" lon="9.0000000">
+        <ele>102.05</ele>
+        <time>2026-06-03T07:34:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0081757" lon="9.0000000">
+        <ele>102.27</ele>
+        <time>2026-06-03T07:35:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0089932" lon="9.0000000">
+        <ele>102.50</ele>
+        <time>2026-06-03T07:35:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0098108" lon="9.0000000">
+        <ele>102.73</ele>
+        <time>2026-06-03T07:36:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0106283" lon="9.0000000">
+        <ele>102.95</ele>
+        <time>2026-06-03T07:36:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0114459" lon="9.0000000">
+        <ele>103.18</ele>
+        <time>2026-06-03T07:37:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0122635" lon="9.0000000">
+        <ele>103.41</ele>
+        <time>2026-06-03T07:37:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0130810" lon="9.0000000">
+        <ele>103.64</ele>
+        <time>2026-06-03T07:38:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0138986" lon="9.0000000">
+        <ele>103.86</ele>
+        <time>2026-06-03T07:38:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0147162" lon="9.0000000">
+        <ele>104.09</ele>
+        <time>2026-06-03T07:39:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0155337" lon="9.0000000">
+        <ele>104.32</ele>
+        <time>2026-06-03T07:39:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0163513" lon="9.0000000">
+        <ele>104.55</ele>
+        <time>2026-06-03T07:40:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0171689" lon="9.0000000">
+        <ele>104.77</ele>
+        <time>2026-06-03T07:40:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0179864" lon="9.0000000">
+        <ele>105.00</ele>
+        <time>2026-06-03T07:41:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0188040" lon="9.0000000">
+        <ele>105.23</ele>
+        <time>2026-06-03T07:41:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0196216" lon="9.0000000">
+        <ele>105.45</ele>
+        <time>2026-06-03T07:42:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0204391" lon="9.0000000">
+        <ele>105.68</ele>
+        <time>2026-06-03T07:42:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0212567" lon="9.0000000">
+        <ele>105.91</ele>
+        <time>2026-06-03T07:43:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0220743" lon="9.0000000">
+        <ele>106.14</ele>
+        <time>2026-06-03T07:43:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0228918" lon="9.0000000">
+        <ele>106.36</ele>
+        <time>2026-06-03T07:44:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0237094" lon="9.0000000">
+        <ele>106.59</ele>
+        <time>2026-06-03T07:44:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0245270" lon="9.0000000">
+        <ele>106.82</ele>
+        <time>2026-06-03T07:45:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0253445" lon="9.0000000">
+        <ele>107.05</ele>
+        <time>2026-06-03T07:45:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0261621" lon="9.0000000">
+        <ele>107.27</ele>
+        <time>2026-06-03T07:46:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0269796" lon="9.0000000">
+        <ele>107.50</ele>
+        <time>2026-06-03T07:46:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0277972" lon="9.0000000">
+        <ele>107.73</ele>
+        <time>2026-06-03T07:47:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0286148" lon="9.0000000">
+        <ele>107.95</ele>
+        <time>2026-06-03T07:47:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0294323" lon="9.0000000">
+        <ele>108.18</ele>
+        <time>2026-06-03T07:48:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0302499" lon="9.0000000">
+        <ele>108.41</ele>
+        <time>2026-06-03T07:48:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0310675" lon="9.0000000">
+        <ele>108.64</ele>
+        <time>2026-06-03T07:49:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0318850" lon="9.0000000">
+        <ele>108.86</ele>
+        <time>2026-06-03T07:49:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0327026" lon="9.0000000">
+        <ele>109.09</ele>
+        <time>2026-06-03T07:50:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0335202" lon="9.0000000">
+        <ele>109.32</ele>
+        <time>2026-06-03T07:50:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0343377" lon="9.0000000">
+        <ele>109.55</ele>
+        <time>2026-06-03T07:51:00Z</time>
+      </trkpt>
+      <trkpt lat="45.0351553" lon="9.0000000">
+        <ele>109.77</ele>
+        <time>2026-06-03T07:51:30Z</time>
+      </trkpt>
+      <trkpt lat="45.0359729" lon="9.0000000">
+        <ele>110.00</ele>
+        <time>2026-06-03T07:52:00Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
