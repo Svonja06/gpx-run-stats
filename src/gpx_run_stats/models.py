@@ -37,3 +37,50 @@ class RunSummary:
     elevation_gain_m: float | None
     elevation_loss_m: float | None
     splits: tuple[Split, ...]
+
+
+@dataclass(frozen=True)
+class RunRow:
+    """One file in a folder summary, already in chronological order."""
+
+    date: str | None
+    filename: str
+    distance_km: float
+    moving_time_s: float | None
+    average_pace_s_per_km: float | None
+    rolling_pace_s_per_km: float | None
+    elevation_gain_m: float | None
+    iso_week: str | None
+
+
+@dataclass(frozen=True)
+class WeekRow:
+    """Mileage for one ISO week, or the ``Undated`` bucket."""
+
+    iso_week: str
+    run_count: int
+    distance_km: float
+    moving_time_s: float | None
+    average_pace_s_per_km: float | None
+    elevation_gain_m: float | None
+
+
+@dataclass(frozen=True)
+class FolderTotals:
+    """Distance, time, pace, and elevation across every run in a folder."""
+
+    run_count: int
+    distance_km: float
+    moving_time_s: float | None
+    average_pace_s_per_km: float | None
+    elevation_gain_m: float | None
+
+
+@dataclass(frozen=True)
+class FolderSummary:
+    """Per-run rows, ISO-week mileage, and overall totals for a folder."""
+
+    window: int
+    totals: FolderTotals
+    runs: tuple[RunRow, ...]
+    weeks: tuple[WeekRow, ...]

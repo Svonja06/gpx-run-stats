@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "gpx-run-stats"
 version = "0.1.0"
-description = "Summarize a GPX 1.1 running track: distance, pace, elevation, and per-km splits."
+description = "Summarize GPX 1.1 running tracks: distance, pace, elevation, splits, and folder reports."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
